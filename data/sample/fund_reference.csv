@@ -1,0 +1,21 @@
+fund_id,fund_name,fund_category,nav
+F100,Total Stock Market Index,Equity,14.05
+F101,Total Bond Market Index,International Equity,67.26
+F102,International Growth Fund,Fixed Income,186.23
+F103,Short-Term Treasury Fund,Balanced,29.04
+F104,500 Index Fund,Money Market,15.69
+F105,Mid-Cap Growth Fund,Equity,60.91
+F106,Small-Cap Value Fund,Balanced,153.69
+F107,Emerging Markets Fund,Balanced,56.12
+F108,High-Yield Corporate Bond Fund,Balanced,109.52
+F109,Municipal Money Market Fund,Money Market,150.6
+F110,Balanced Index Fund,Equity,191.63
+F111,Real Estate Index Fund,Fixed Income,176.95
+F112,Health Care Fund,International Equity,75.24
+F113,Technology Fund,Fixed Income,239.65
+F114,Energy Fund,International Equity,32.73
+F115,Dividend Growth Fund,Money Market,31.41
+F116,Target Retirement 2050 Fund,International Equity,154.1
+F117,Target Retirement 2030 Fund,Equity,184.6
+F118,Intermediate Treasury Fund,Balanced,38.21
+F119,Global ex-US Fund,Money Market,27.07
